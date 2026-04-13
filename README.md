@@ -3,8 +3,8 @@
 This repository contains the MATLAB implementation for the paper:
 
 **Arshad Afzal**,  
-**“An Adaptive Scheme for Neuron Center Selection to Design an Efficient Radial Basis Neural Network Using PSO”**  
-*Mathematics*, 2026, **14**(3), 469.
+**An Adaptive Scheme for Neuron Center Selection to Design an Efficient Radial Basis Neural Network Using PSO**  
+Mathematics, 2026, **14**(3), 469.
 
 ## Paper
 - Journal page: https://www.mdpi.com/2227-7390/14/3/469
@@ -27,3 +27,25 @@ This repository provides MATLAB code for training and testing a Radial Basis Neu
 ```matlab
 stats = rbnn_pso(X, Y, gamma, tol, pop, Maxiter);
 yhat = predict(stats, Xtest);
+```
+
+## Citation
+
+If you use this code in your research, please cite the following paper:
+
+Afzal, A. An Adaptive Scheme for Neuron Center Selection to Design an Efficient Radial Basis Neural Network Using PSO. Mathematics 2026, 14, 469.  
+https://doi.org/10.3390/math14030469
+
+### BibTeX
+
+```bibtex
+@article{Afzal2026,
+  author  = {Afzal, Arshad},
+  title   = {An Adaptive Scheme for Neuron Center Selection to Design an Efficient Radial Basis Neural Network Using PSO},
+  journal = {Mathematics},
+  volume  = {14},
+  number  = {3},
+  pages   = {469},
+  year    = {2026},
+  doi     = {10.3390/math14030469}
+}

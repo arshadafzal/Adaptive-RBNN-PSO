@@ -14,11 +14,10 @@ This repository contains the MATLAB implementation for the paper:
 This repository provides MATLAB code for training and testing a Radial Basis Neural Network (RBNN) using Particle Swarm Optimization (PSO) for adaptive neuron center selection.
 
 ## Files
-- `src/rbnn_pso.m` - training function
-- `src/mse_pso.m` - objective function for PSO
-- `src/rbf.m` - Gaussian radial basis function
-- `src/predict.m` - prediction function
-- `src/example.m` - example script
+- `rbnn_pso.m` - training function
+- `mse_pso.m` - objective function for PSO
+- `rbf.m` - Gaussian radial basis function
+- `predict.m` - prediction function
 
 ## Inputs
 - `X` - normalized input feature matrix (N × d), scaled to [0,1] using min-max normalization

@@ -22,6 +22,7 @@ This repository provides MATLAB code for training and testing a Radial Basis Neu
 ## Inputs
 - `X` - normalized input feature matrix (N × d), scaled to [0,1] using min-max normalization
 - `Y` - target output vector (N × 1)
+- `gamma` and `tol` - Network parameter (Learn using a validation set)
 
 ## Usage
 ```matlab
